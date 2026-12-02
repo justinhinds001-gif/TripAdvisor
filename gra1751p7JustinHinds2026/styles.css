@@ -1,0 +1,131 @@
+@charset "utf-8";
+.sansation-light {
+  font-family: "Sansation", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.sansation-regular {
+  font-family: "Sansation", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.sansation-bold {
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.sansation-light-italic {
+  font-family: "Sansation", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+h1, h2, h3 {
+	margin: 0;
+	text-align: center;
+	font-family: "Sansation", sans-serif;
+	color: #333;
+}
+section {
+	width: 50%;
+	display: inline-block;
+	padding: 16px;
+	margin-right: -4px;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+	vertical-align: top;
+}
+label {
+	display: block;
+	font-family: "Sansation", sans-serif;
+	padding: 16px;
+	font-size: 12px;
+}
+input, select {
+	margin: 16px;
+	padding: 16px;
+	border-radius: 8px;
+	width: 90%;
+}
+#tandc_txt {
+	width: auto;
+	margin-left: 16px;
+	margin-top: -24px;
+}
+#salute {
+	width: 25%;
+	display: inline-block;
+	margin-right: -4px;
+}
+#first {
+	width: 72%;
+	display: inline-block;
+	margin-right: -4px;
+}
+#submit_btn {
+	width: 250px;
+	margin: 0 auto;
+	display: block;
+	color: #fff;
+	border-radius: 30px;
+	background-color: #0210D4;
+	font-size: 20px;
+}
+
+
+
+
+
+
+
+
+
+.sansation-regular-italic {
+  font-family: "Sansation", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.sansation-bold-italic {
+  font-family: "Sansation", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+body {
+	padding: 0;
+	margin: 0;
+	background-color: #CCCCCC;
+	font-family: "Sansation", sans-serif;
+	background-image: url(niklas-jonasson-ZPbfvIN4NXs-unsplash.jpg), -webkit-linear-gradient(270deg,rgba(1,212,83,0.72) 0%,rgba(255,0,0,1.00) 100%);
+	background-image: url(niklas-jonasson-ZPbfvIN4NXs-unsplash.jpg), -moz-linear-gradient(270deg,rgba(1,212,83,0.72) 0%,rgba(255,0,0,1.00) 100%);
+	background-image: url(niklas-jonasson-ZPbfvIN4NXs-unsplash.jpg), -o-linear-gradient(270deg,rgba(1,212,83,0.72) 0%,rgba(255,0,0,1.00) 100%);
+	background-image: url(niklas-jonasson-ZPbfvIN4NXs-unsplash.jpg), linear-gradient(180deg,rgba(1,212,83,0.72) 0%,rgba(255,0,0,1.00) 100%);
+}
+wrapper {
+	width: 1366px;
+	margin: 0 auto;
+	display: block;
+	background-color: #01D453;
+}
+header {
+	height: 100px;
+	border-left: medium;
+	border-right: medium;
+	border-bottom: 20px solid #000;
+	border-top: medium;
+	font-family: "Sansation", sans-serif
+}
+#triplogo {
+	padding: 0 auto;
+	margin-top: -49px;
+
+}
+
+footer {
+	padding: 16px;
+	font-size: 12px;
+	font-family: "Sansation", sans-serif;
+}
